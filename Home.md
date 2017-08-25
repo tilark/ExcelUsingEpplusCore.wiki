@@ -154,4 +154,12 @@ public abstract class ReadFromExcelService
             ViewBag.ErrorMessage = result;
             return View();
         }
+ private bool IsValidFile(IFormFile file)
+        {
+            if (file != null)
+            {
+                return true;
+            }
+            return false;
+        }
 ```
